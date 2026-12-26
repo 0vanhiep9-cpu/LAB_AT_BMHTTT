@@ -1,9 +1,0 @@
-# [SỬA v2] Đồng bộ với requirements.txt (bản giữa kỳ lệch phiên bản Python/thư viện)
-name: dt098-dp
-channels:
-  - conda-forge
-dependencies:
-  - python=3.11
-  - pip
-  - pip:
-    - -r requirements.txt
