@@ -1,0 +1,8 @@
+id,source,description,impact,severity
+L1,paper,Paper is pure modal-logic theory with no experiments.,Cannot replicate numerical results; only conceptual validation.,High
+L2,paper,De re/de dicto mapping to DP is informal in the paper.,"Our DP → anonymity bridge is an interpretation, not a proof.",High
+L3,paper,Paper assumes one-to-one individual-to-record mapping.,Network traffic via NAT violates this; sensitivity may be underestimated.,Medium
+L4,paper,No treatment of temporal correlation in log data.,Slow-scan attacks create cross-record correlation; DP independence assumption breaks.,Medium
+L5,paper,Paper does not quantify utility loss under anonymization.,No numeric baseline from paper to compare against; our metrics are our contribution.,Low
+L6,ours,Synthetic dataset; may not capture real traffic distributions.,Generalisability to production IDS logs is unconfirmed.,Medium
+L7,ours,Only n=3 seeds; statistical power for rare-category claims is limited.,"Confidence intervals for rare categories (Backdoors, Shellcode) are wide.",Medium

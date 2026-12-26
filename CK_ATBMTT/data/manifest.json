@@ -1,0 +1,75 @@
+{
+  "dataset": "UNSW-NB15",
+  "is_synthetic": false,
+  "source_url": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+  "licence": "Non-commercial academic research (UNSW Sydney)",
+  "citation": "Moustafa & Slay (2015), MilCIS 2015",
+  "version": "2015-v1",
+  "generated": "2026-12-08",
+  "generator_seed": null,
+  "n_rows": 2059415,
+  "columns": [
+    "Stime",
+    "proto",
+    "service",
+    "dur",
+    "sbytes",
+    "dbytes",
+    "attack_cat",
+    "Label",
+    "sbytes_clipped",
+    "severity_score",
+    "hour_of_day"
+  ],
+  "parquet_path": "data/processed/alerts.parquet",
+  "sha256": "95c764c556806ed12a5d4dd092e83ee0d04dfbc53471cd60f8f948c1583f094e",
+  "terms": "Dataset is used solely for non-commercial academic research. Real UNSW-NB15 data; cite Moustafa & Slay (2015).",
+  "source_details": {
+    "input_files": [
+      {
+        "file": "UNSW-NB15_1.csv",
+        "sha256": "7d851bbeabd27894ce39c8e78835c73341fc946652fb7743b9eff193b55eb511",
+        "rows": 700001
+      },
+      {
+        "file": "UNSW-NB15_2.csv",
+        "sha256": "6130ad02873cc6069ae695cf2844f2e8c2e9a9a1b7532dd82ab8f202757cacf8",
+        "rows": 700001
+      },
+      {
+        "file": "UNSW-NB15_3.csv",
+        "sha256": "ae990a96c3dfcd425ce2801aadb1727a34d5e0ae6d8215dbcdae60dedfaef640",
+        "rows": 700001
+      },
+      {
+        "file": "UNSW-NB15_4.csv",
+        "sha256": "cdf563692d51d405541dd659ddcdad9fa01f001f05fe9fc4b67f00ca12fbc96a",
+        "rows": 440044
+      }
+    ],
+    "rows_raw": 2540047,
+    "rows_after_dedup": 2059415,
+    "rows_after_cleaning": 2059415,
+    "unknown_categories_dropped": 0
+  },
+  "quality": {
+    "n_duplicates_dropped": 480632,
+    "missing_pct": 0.0,
+    "label_balance": {
+      "0": 0.9516158714974884,
+      "1": 0.048384128502511635
+    },
+    "category_dist": {
+      "Normal": 1959772,
+      "Exploits": 27599,
+      "Generic": 25378,
+      "Fuzzers": 21795,
+      "Reconnaissance": 13357,
+      "DoS": 5665,
+      "Analysis": 2184,
+      "Backdoors": 1983,
+      "Shellcode": 1511,
+      "Worms": 171
+    }
+  }
+}

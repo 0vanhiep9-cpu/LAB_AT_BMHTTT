@@ -1,0 +1,43 @@
+experiment:
+  name: "DT098_DP_SecurityLogs"
+  version: "1.0.0"
+  date: "2026-10-16"
+
+reproducibility:
+  global_seed: 42
+  seeds: [42, 43, 44]
+  n_runs: 3
+
+data:
+  dataset: "UNSW-NB15 (synthetic)"
+  source_url: "https://research.unsw.edu.au/projects/unsw-nb15-dataset"
+  license: "Non-commercial academic research (UNSW Sydney)"
+  n_samples: 50000
+  train_ratio: 0.70
+  split_strategy: "temporal"
+
+queries:
+  - {name: q1_alert_count_by_category, type: count,      sensitivity: 1.0}
+  - {name: q2_avg_severity,            type: mean,       sensitivity: "2C/n"}
+  - {name: q3_total_bytes,             type: sum,        sensitivity: 100000}
+  - {name: q4_attack_ratio,            type: proportion, sensitivity: "1/n"}
+
+privacy:
+  epsilon_grid: [0.01, 0.05, 0.1, 0.5, 1.0, 2.0, 5.0, 10.0]
+  delta: 1.0e-5
+  epsilon_test: 0.5        # reserved for suppression (from PrivacyLens)
+  min_group_size: 5        # suppress groups smaller than this
+  alert_threshold: 0.40    # attack_ratio > 0.40 → ALERT decision (pre-registered)
+
+mechanisms:
+  - {name: none,             type: baseline}
+  - {name: laplace,          type: pure_dp}
+  - {name: gaussian,         type: approximate_dp}
+  - {name: adaptive_laplace, type: pure_dp_variant}  # OUR CONTRIBUTION
+
+success_criteria:
+  SC1: "Relative error < 10% for ε ≥ 1.0"
+  SC2: "Decision stability ≥ 0.80 for ε ≥ 1.0"
+  SC3: "Gaussian δ ≤ 1/n_train"
+  SC4: "Top-3 Jaccard ≥ 0.67 at ε ≥ 1.0"
+  SC5: "Runtime < 120 s for full grid"

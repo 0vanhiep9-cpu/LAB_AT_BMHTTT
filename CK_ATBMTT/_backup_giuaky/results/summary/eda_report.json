@@ -1,0 +1,127 @@
+{
+  "class_imbalance": {
+    "binary_balance": {
+      "0": 0.5592285714285714,
+      "1": 0.4407714285714286
+    },
+    "binary_imbalance_ratio": 1.2687495948661438,
+    "category_counts": {
+      "Normal": 19573,
+      "Generic": 6341,
+      "Exploits": 3915,
+      "Fuzzers": 2060,
+      "DoS": 1373,
+      "Reconnaissance": 703,
+      "Analysis": 344,
+      "Backdoors": 321,
+      "Shellcode": 188,
+      "Worms": 182
+    },
+    "rare_categories_lt1pct": [
+      "Analysis",
+      "Backdoors",
+      "Shellcode",
+      "Worms"
+    ],
+    "dp_risk_note": "Rare categories (<1%) will have very low true counts. DP noise (scale = \u0394/\u03b5) can dominate the signal for these groups \u2014 suppress or merge before publishing DP statistics."
+  },
+  "temporal_leakage": {
+    "train_time_range": [
+      1420000034,
+      1421817352
+    ],
+    "test_time_range": [
+      1421817427,
+      1422591888
+    ],
+    "overlap_detected": false,
+    "status": "PASS \u2013 no temporal leakage",
+    "note": "Temporal split ensures DP queries on train data cannot leak test distributions."
+  },
+  "privacy_boundary": {
+    "de_re_fields": [],
+    "de_dicto_fields": [
+      "attack_cat",
+      "Label",
+      "severity_score",
+      "sbytes_clipped",
+      "dur",
+      "hour_of_day"
+    ],
+    "present_de_re": [],
+    "privacy_boundary": "DP queries operate ONLY on de dicto fields. De re fields (IP addresses, ports) are excluded from all published statistics. This implements the anonymity model of Jiang & Naumov (2025): publishing de dicto knowledge (category counts) while suppressing de re knowledge (individual connection identity).",
+    "trusted_curator": true,
+    "trust_model": "Central curator (this script) adds noise before release. Analysts only see noisy aggregates."
+  },
+  "threat_model": {
+    "n_train": 35000,
+    "attack_ratio": 0.4407714285714286,
+    "attack_types_detected": [
+      "Exploits",
+      "Normal",
+      "Fuzzers",
+      "Generic",
+      "Analysis",
+      "DoS",
+      "Reconnaissance",
+      "Shellcode",
+      "Backdoors",
+      "Worms"
+    ],
+    "threats_considered": [
+      {
+        "name": "Differencing attack",
+        "description": "Attacker queries with/without a target record to infer membership.",
+        "mitigation": "Laplace/Gaussian noise with sensitivity=1 for COUNT queries.",
+        "risk_at_eps1": "LOW \u2013 noise scale=1 vs typical group size ~3500."
+      },
+      {
+        "name": "Averaging attack",
+        "description": "Attacker repeats nearly-identical queries to average out noise.",
+        "mitigation": "Per-query \u03b5 budget; budget exhaustion blocks repeated queries.",
+        "risk_at_eps1": "MEDIUM \u2013 after k queries noise reduces by \u221ak; budget limits k."
+      },
+      {
+        "name": "Rare-category inference",
+        "description": "Groups with n<5 records are nearly uniquely identifiable.",
+        "mitigation": "Suppression: groups below min_group_size=5 return null.",
+        "risk_at_eps1": "LOW after suppression."
+      },
+      {
+        "name": "Composition attack",
+        "description": "Running all 4 queries accumulates \u03b5_total = 4\u03b5.",
+        "mitigation": "Budget ledger enforces total \u03b5; tracked in privacy_budget.csv.",
+        "risk_at_eps1": "ACCEPTABLE \u2013 \u03b5_total=4 with \u03b4=1e-5 for Gaussian."
+      }
+    ],
+    "out_of_scope": [
+      "Active network attacks against real infrastructure",
+      "Model inversion / gradient leakage (no ML model here)",
+      "Side-channel timing attacks on the noise generation"
+    ]
+  },
+  "success_criteria": {
+    "SC1": {
+      "criterion": "Relative error < 10% for \u03b5 \u2265 1.0",
+      "rationale": "10% acceptable for trend monitoring in SOC dashboards."
+    },
+    "SC2": {
+      "criterion": "Decision stability \u2265 0.80 for \u03b5 \u2265 1.0 (3 seeds)",
+      "rationale": "SOC analysts need \u226580% agreement on ALERT/NORMAL decisions."
+    },
+    "SC3": {
+      "criterion": "Gaussian \u03b4 \u2264 1/n_train = 2.86e-05",
+      "rationale": "Standard condition for meaningful approximate DP guarantee."
+    },
+    "SC4": {
+      "criterion": "Top-3 attack category ranking Jaccard \u2265 0.67 at \u03b5 \u2265 1.0",
+      "rationale": "Attack priority order must be stable for incident response."
+    },
+    "SC5": {
+      "criterion": "Full experiment grid runtime < 120 seconds",
+      "rationale": "Must be feasible on standard laptop without GPU."
+    },
+    "registered_before_experiments": true,
+    "note": "These criteria were written into experiment_config.yaml before any run."
+  }
+}

@@ -1,0 +1,6 @@
+id,criterion,threshold,actual,met
+SC1,Relative error < 10 % for ε ≥ 1.0 (Q1 alert_count),< 10 %,0.08 %,PASS
+SC2,Decision stability ≥ 0.8 for ε ≥ 1.0,≥ 0.80,1.000,PASS
+SC3,Gaussian δ ≤ 1/n,≤ 6.94e-07,"δ = 1e-5, 1/n = 6.94e-07",FAIL
+SC4,Top-3 ranking Jaccard ≥ 0.67 at ε ≥ 1.0,≥ 0.67,1.000,PASS
+SC5,Full grid runtime < 120 s,< 120 s,10.6 s,PASS

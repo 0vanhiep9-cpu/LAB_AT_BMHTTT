@@ -1,0 +1,195 @@
+{
+  "mechanism": "none",
+  "epsilon": 1.0,
+  "delta": 1e-05,
+  "seed": 43,
+  "n_train": 35000,
+  "status": "success",
+  "runtime_s": 0.04323530000056053,
+  "memory_mb": 0.0,
+  "queries": {
+    "q1_count": {
+      "query_name": "alert_count_by_category",
+      "groups": {
+        "Analysis": 344.0,
+        "Backdoors": 321.0,
+        "DoS": 1373.0,
+        "Exploits": 3915.0,
+        "Fuzzers": 2060.0,
+        "Generic": 6341.0,
+        "Normal": 19573.0,
+        "Reconnaissance": 703.0,
+        "Shellcode": 188.0,
+        "Worms": 182.0
+      },
+      "true_values": {
+        "Normal": 19573.0,
+        "Generic": 6341.0,
+        "Exploits": 3915.0,
+        "Fuzzers": 2060.0,
+        "DoS": 1373.0,
+        "Reconnaissance": 703.0,
+        "Analysis": 344.0,
+        "Backdoors": 321.0,
+        "Shellcode": 188.0,
+        "Worms": 182.0
+      },
+      "suppressed_groups": [],
+      "ci_95": {
+        "Analysis": null,
+        "Backdoors": null,
+        "DoS": null,
+        "Exploits": null,
+        "Fuzzers": null,
+        "Generic": null,
+        "Normal": null,
+        "Reconnaissance": null,
+        "Shellcode": null,
+        "Worms": null
+      },
+      "noise_meta": {
+        "Analysis": null,
+        "Backdoors": null,
+        "DoS": null,
+        "Exploits": null,
+        "Fuzzers": null,
+        "Generic": null,
+        "Normal": null,
+        "Reconnaissance": null,
+        "Shellcode": null,
+        "Worms": null
+      }
+    },
+    "q2_severity": {
+      "query_name": "avg_severity_by_category",
+      "groups": {
+        "Analysis": 0.5011688953488371,
+        "Backdoors": 0.8515728971962616,
+        "DoS": 0.9001642388929352,
+        "Exploits": 0.8004492464878672,
+        "Fuzzers": 0.40018495145631067,
+        "Generic": 0.5508241917678599,
+        "Normal": 0.08090541051448424,
+        "Reconnaissance": 0.45047994310099576,
+        "Shellcode": 0.942727659574468,
+        "Worms": 0.9198697802197803
+      },
+      "true_values": {
+        "Analysis": 0.5011688953488371,
+        "Backdoors": 0.8515728971962616,
+        "DoS": 0.9001642388929352,
+        "Exploits": 0.8004492464878672,
+        "Fuzzers": 0.40018495145631067,
+        "Generic": 0.5508241917678599,
+        "Normal": 0.08090541051448424,
+        "Reconnaissance": 0.45047994310099576,
+        "Shellcode": 0.942727659574468,
+        "Worms": 0.9198697802197803
+      },
+      "suppressed_groups": [],
+      "ci_95": {
+        "Analysis": null,
+        "Backdoors": null,
+        "DoS": null,
+        "Exploits": null,
+        "Fuzzers": null,
+        "Generic": null,
+        "Normal": null,
+        "Reconnaissance": null,
+        "Shellcode": null,
+        "Worms": null
+      },
+      "noise_meta": {
+        "Analysis": null,
+        "Backdoors": null,
+        "DoS": null,
+        "Exploits": null,
+        "Fuzzers": null,
+        "Generic": null,
+        "Normal": null,
+        "Reconnaissance": null,
+        "Shellcode": null,
+        "Worms": null
+      }
+    },
+    "q3_bytes": {
+      "query_name": "total_bytes_by_category",
+      "groups": {
+        "Analysis": 8787477.0,
+        "Backdoors": 7891745.0,
+        "DoS": 33316915.0,
+        "Exploits": 98709332.0,
+        "Fuzzers": 51595591.0,
+        "Generic": 157731774.0,
+        "Normal": 491571120.0,
+        "Reconnaissance": 18150327.0,
+        "Shellcode": 4472442.0,
+        "Worms": 4381836.0
+      },
+      "true_values": {
+        "Analysis": 8787477.0,
+        "Backdoors": 7891745.0,
+        "DoS": 33316915.0,
+        "Exploits": 98709332.0,
+        "Fuzzers": 51595591.0,
+        "Generic": 157731774.0,
+        "Normal": 491571120.0,
+        "Reconnaissance": 18150327.0,
+        "Shellcode": 4472442.0,
+        "Worms": 4381836.0
+      },
+      "suppressed_groups": [],
+      "ci_95": {
+        "Analysis": null,
+        "Backdoors": null,
+        "DoS": null,
+        "Exploits": null,
+        "Fuzzers": null,
+        "Generic": null,
+        "Normal": null,
+        "Reconnaissance": null,
+        "Shellcode": null,
+        "Worms": null
+      },
+      "noise_meta": {
+        "Analysis": null,
+        "Backdoors": null,
+        "DoS": null,
+        "Exploits": null,
+        "Fuzzers": null,
+        "Generic": null,
+        "Normal": null,
+        "Reconnaissance": null,
+        "Shellcode": null,
+        "Worms": null
+      }
+    },
+    "q4_ratio": {
+      "query_name": "attack_ratio",
+      "groups": {
+        "attack_ratio": 0.4407714285714286
+      },
+      "true_values": {
+        "attack_ratio": 0.4407714285714286,
+        "n": 35000.0
+      },
+      "suppressed_groups": [],
+      "ci_95": {
+        "attack_ratio": null
+      },
+      "noise_meta": {
+        "attack_ratio": null
+      }
+    }
+  },
+  "budget_snapshot": {
+    "dataset_id": "alerts",
+    "total": 120.0,
+    "consumed": 0.0,
+    "reserved": 0.0,
+    "remaining": 120.0,
+    "pct_used": 0.0,
+    "exhausted": false
+  },
+  "error": ""
+}

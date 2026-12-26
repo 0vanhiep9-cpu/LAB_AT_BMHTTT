@@ -1,0 +1,17 @@
+mechanism,query,mean_rel_error_pct_at_eps1
+adaptive_laplace,q1_count,0.06801613155311903
+adaptive_laplace,q2_severity,0.45174601413528337
+adaptive_laplace,q3_bytes,26.847281607765726
+adaptive_laplace,q4_ratio,0.003566721016831879
+gaussian,q1_count,0.3903220607601892
+gaussian,q2_severity,0.796176696027907
+gaussian,q3_bytes,26.539720185627807
+gaussian,q4_ratio,0.01296330855605854
+laplace,q1_count,0.06801613155311903
+laplace,q2_severity,0.45174601413528337
+laplace,q3_bytes,6.492412609741748
+laplace,q4_ratio,0.0029748547716291164
+none,q1_count,0.0
+none,q2_severity,0.0
+none,q3_bytes,0.0
+none,q4_ratio,0.0

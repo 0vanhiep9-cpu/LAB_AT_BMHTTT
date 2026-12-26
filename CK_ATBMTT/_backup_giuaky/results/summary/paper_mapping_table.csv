@@ -1,0 +1,7 @@
+paper_concept,paper_claim,our_implementation,metric_used,expected_outcome,replication_status
+De dicto anonymity,Knowledge about a category (not individual) preserves anonymity,Noisy aggregate COUNT per attack_cat (DP-protected),Relative error % of Q1 alert_count_by_category,Low ε → high noise → de dicto category info preserved,Conceptual (paper is pure theory; we validate empirically)
+De re knowledge threat,Exact individual-level knowledge violates anonymity,Baseline (mechanism=none) exposes exact true counts,Decision stability = 1.0 for baseline (no noise variance),Baseline is perfectly stable but privacy-unsafe,Confirmed
+Privacy-utility tradeoff,Stronger anonymity reduces data utility,"ε grid 0.01→10, all three mechanisms",Relative error vs ε (joint plot),ε* ≈ 1.0 balances error < 10 % and stability ≥ 0.8,Extended (paper does not quantify numerically)
+Anonymity robustness,Anonymity should hold across different contexts,"3 seeds × 8 ε: decision stability, Jaccard, Spearman","threshold_crossing_agreement, top3_jaccard_mean",Stability ≥ 0.8 at ε ≥ 1.0,Extended
+Query composition,Multiple queries consume more privacy budget,Sequential composition: 4 queries × ε_i = ε_total,budget_consumed in ledger snapshot,Total ε spent = sum of per-query ε,Implemented
+Context-aware anonymization,Uniform noise is suboptimal; context should guide protection,Adaptive Laplace variant: DP quantile clip bound,Relative error improvement vs fixed Laplace at same ε,Adaptive reduces error ≥ 15 % at ε ≤ 1.0,Novel contribution (not in paper)

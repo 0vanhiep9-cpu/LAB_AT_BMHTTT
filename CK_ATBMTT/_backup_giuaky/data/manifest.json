@@ -1,0 +1,47 @@
+{
+  "dataset": "UNSW-NB15",
+  "is_synthetic": true,
+  "source_url": "https://research.unsw.edu.au/projects/unsw-nb15-dataset",
+  "licence": "Non-commercial academic research (UNSW Sydney)",
+  "citation": "Moustafa & Slay (2015), MilCIS 2015",
+  "version": "2015-v1",
+  "generated": "2026-10-16",
+  "generator_seed": 42,
+  "n_rows": 50000,
+  "columns": [
+    "Stime",
+    "proto",
+    "service",
+    "dur",
+    "sbytes",
+    "dbytes",
+    "sbytes_clipped",
+    "severity_score",
+    "attack_cat",
+    "Label",
+    "hour_of_day"
+  ],
+  "parquet_path": "data/processed/alerts.parquet",
+  "sha256": "7d51f5f1953f5d8d0a8708e33d7c910cc6f5a5f30d6e517d07fc58672f08e1a3",
+  "terms": "Dataset is used solely for non-commercial academic research. No real PII. Synthetic data generated with fixed seed=42.",
+  "quality": {
+    "n_duplicates_dropped": 0,
+    "missing_pct": 0.0,
+    "label_balance": {
+      "0": 0.55782,
+      "1": 0.44218
+    },
+    "category_dist": {
+      "Normal": 27891,
+      "Generic": 9081,
+      "Exploits": 5599,
+      "Fuzzers": 2946,
+      "DoS": 1979,
+      "Reconnaissance": 1024,
+      "Analysis": 488,
+      "Backdoors": 469,
+      "Shellcode": 267,
+      "Worms": 256
+    }
+  }
+}

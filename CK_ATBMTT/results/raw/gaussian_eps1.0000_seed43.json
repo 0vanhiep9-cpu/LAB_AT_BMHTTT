@@ -1,0 +1,504 @@
+{
+  "mechanism": "gaussian",
+  "epsilon": 1.0,
+  "delta": 1e-05,
+  "seed": 43,
+  "n_train": 1441594,
+  "status": "success",
+  "runtime_s": 0.21768509999992602,
+  "memory_mb": 0.0,
+  "queries": {
+    "q1_count": {
+      "query_name": "alert_count_by_category",
+      "groups": {
+        "Analysis": 1158.9111303237457,
+        "Backdoors": 959.5300334949343,
+        "DoS": 2949.8156055668123,
+        "Exploits": 13898.61007530116,
+        "Fuzzers": 11260.56918535815,
+        "Generic": 11578.624767433714,
+        "Normal": 1392245.0621422525,
+        "Reconnaissance": 6686.767507863732,
+        "Shellcode": 760.0766961648263,
+        "Worms": 92.57561234809691
+      },
+      "true_values": {
+        "Analysis": 1158.0,
+        "Backdoors": 957.0,
+        "DoS": 2952.0,
+        "Exploits": 13902.0,
+        "Fuzzers": 11268.0,
+        "Generic": 11575.0,
+        "Normal": 1392245.0,
+        "Reconnaissance": 6686.0,
+        "Shellcode": 763.0,
+        "Worms": 88.0
+      },
+      "suppressed_groups": [],
+      "ci_95": {
+        "Analysis": [
+          1151.5990923195013,
+          1166.2231683279902
+        ],
+        "Backdoors": [
+          952.2179954906898,
+          966.8420714991788
+        ],
+        "DoS": [
+          2942.5035675625677,
+          2957.127643571057
+        ],
+        "Exploits": [
+          13891.298037296916,
+          13905.922113305403
+        ],
+        "Fuzzers": [
+          11253.257147353906,
+          11267.881223362394
+        ],
+        "Generic": [
+          11571.31272942947,
+          11585.936805437957
+        ],
+        "Normal": [
+          1392237.7501042483,
+          1392252.3741802566
+        ],
+        "Reconnaissance": [
+          6679.4554698594875,
+          6694.079545867977
+        ],
+        "Shellcode": [
+          752.7646581605818,
+          767.3887341690709
+        ],
+        "Worms": [
+          85.2635743438524,
+          99.88765035234142
+        ]
+      },
+      "noise_meta": {
+        "Analysis": {
+          "mechanism": "gaussian",
+          "noise_scale": 3.730631634818632,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 7.312038004244519,
+          "snr": 310.4032006784549,
+          "noise_dominates": false
+        },
+        "Backdoors": {
+          "mechanism": "gaussian",
+          "noise_scale": 3.730631634818632,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 7.312038004244519,
+          "snr": 256.5249249130236,
+          "noise_dominates": false
+        },
+        "DoS": {
+          "mechanism": "gaussian",
+          "noise_scale": 3.730631634818632,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 7.312038004244519,
+          "snr": 791.2869157191699,
+          "noise_dominates": false
+        },
+        "Exploits": {
+          "mechanism": "gaussian",
+          "noise_scale": 3.730631634818632,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 7.312038004244519,
+          "snr": 3726.446714880725,
+          "noise_dominates": false
+        },
+        "Fuzzers": {
+          "mechanism": "gaussian",
+          "noise_scale": 3.730631634818632,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 7.312038004244519,
+          "snr": 3020.4000563426853,
+          "noise_dominates": false
+        },
+        "Generic": {
+          "mechanism": "gaussian",
+          "noise_scale": 3.730631634818632,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 7.312038004244519,
+          "snr": 3102.6917511684933,
+          "noise_dominates": false
+        },
+        "Normal": {
+          "mechanism": "gaussian",
+          "noise_scale": 3.730631634818632,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 7.312038004244519,
+          "snr": 373192.8360350392,
+          "noise_dominates": false
+        },
+        "Reconnaissance": {
+          "mechanism": "gaussian",
+          "noise_scale": 3.730631634818632,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 7.312038004244519,
+          "snr": 1792.1898097894207,
+          "noise_dominates": false
+        },
+        "Shellcode": {
+          "mechanism": "gaussian",
+          "noise_scale": 3.730631634818632,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 7.312038004244519,
+          "snr": 204.52300701007,
+          "noise_dominates": false
+        },
+        "Worms": {
+          "mechanism": "gaussian",
+          "noise_scale": 3.730631634818632,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 7.312038004244519,
+          "snr": 23.58849884257688,
+          "noise_dominates": false
+        }
+      }
+    },
+    "q2_severity": {
+      "query_name": "avg_severity_by_category",
+      "groups": {
+        "Analysis": 0.506379182661248,
+        "Backdoors": 0.848053750735515,
+        "DoS": 0.8979518412379941,
+        "Exploits": 0.7994266579627849,
+        "Fuzzers": 0.39985782032807815,
+        "Generic": 0.5512303515612387,
+        "Normal": 0.07999156662174774,
+        "Reconnaissance": 0.4475853130397162,
+        "Shellcode": 0.958810714252689,
+        "Worms": 1.0
+      },
+      "true_values": {
+        "Analysis": 0.5,
+        "Backdoors": 0.85,
+        "DoS": 0.9,
+        "Exploits": 0.8,
+        "Fuzzers": 0.39999999999999997,
+        "Generic": 0.55,
+        "Normal": 0.08,
+        "Reconnaissance": 0.45000000000000007,
+        "Shellcode": 0.9500000000000001,
+        "Worms": 0.92
+      },
+      "suppressed_groups": [],
+      "ci_95": {
+        "Analysis": [
+          0.493927193679279,
+          0.5188311716432171
+        ],
+        "Backdoors": [
+          0.8329567416891305,
+          0.8631507597818996
+        ],
+        "DoS": [
+          0.8930713199423247,
+          0.9028323625336635
+        ],
+        "Exploits": [
+          0.7983905630022999,
+          0.8004627529232698
+        ],
+        "Fuzzers": [
+          0.3985788373833949,
+          0.4011368032727614
+        ],
+        "Generic": [
+          0.5499850042016199,
+          0.5524756989208575
+        ],
+        "Normal": [
+          0.07998121770754217,
+          0.0800019155359533
+        ],
+        "Reconnaissance": [
+          0.4454309509481329,
+          0.44973967513129953
+        ],
+        "Shellcode": [
+          0.9399397767088294,
+          0.9776816517965486
+        ],
+        "Worms": [
+          0.8024254990141048,
+          1.1975745009858954
+        ]
+      },
+      "noise_meta": {
+        "Analysis": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 14.408251918458424,
+          "snr": 78.76319809109914,
+          "noise_dominates": false
+        },
+        "Backdoors": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 14.408251918458424,
+          "snr": 110.65617182591465,
+          "noise_dominates": false
+        },
+        "DoS": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 14.408251918458424,
+          "snr": 361.4128923807119,
+          "noise_dominates": false
+        },
+        "Exploits": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 14.408251918458424,
+          "snr": 1512.906362504263,
+          "noise_dominates": false
+        },
+        "Fuzzers": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 14.408251918458424,
+          "snr": 613.1286466946494,
+          "noise_dominates": false
+        },
+        "Generic": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 14.408251918458424,
+          "snr": 866.0210878194473,
+          "noise_dominates": false
+        },
+        "Normal": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 14.408251918458424,
+          "snr": 15151.318649580977,
+          "noise_dominates": false
+        },
+        "Reconnaissance": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 14.408251918458424,
+          "snr": 409.2829604433333,
+          "noise_dominates": false
+        },
+        "Shellcode": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 14.408251918458424,
+          "snr": 98.60363408693128,
+          "noise_dominates": false
+        },
+        "Worms": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 14.408251918458424,
+          "snr": 11.013244417021394,
+          "noise_dominates": false
+        }
+      }
+    },
+    "q3_bytes": {
+      "query_name": "total_bytes_by_category",
+      "groups": {
+        "Analysis": 825441.3496276995,
+        "Backdoors": 1078505.1588013698,
+        "DoS": 18199905.808667157,
+        "Exploits": 134295892.53124863,
+        "Fuzzers": 58140788.6439988,
+        "Generic": 10853947.625253199,
+        "Normal": 6151013354.059109,
+        "Reconnaissance": 3578747.788843689,
+        "Shellcode": 535781.3174294479,
+        "Worms": 404868.12222624716
+      },
+      "true_values": {
+        "Analysis": 618278.0,
+        "Backdoors": 930663.0,
+        "DoS": 18637135.0,
+        "Exploits": 133582159.0,
+        "Fuzzers": 58597424.0,
+        "Generic": 11480429.0,
+        "Normal": 6151688993.0,
+        "Reconnaissance": 3569059.0,
+        "Shellcode": 409734.0,
+        "Worms": 240357.0
+      },
+      "suppressed_groups": [],
+      "ci_95": {
+        "Analysis": [
+          94237.54920324753,
+          1556645.1500521514
+        ],
+        "Backdoors": [
+          347301.3583769179,
+          1809708.9592258218
+        ],
+        "DoS": [
+          17468702.008242704,
+          18931109.60909161
+        ],
+        "Exploits": [
+          133564688.73082417,
+          135027096.3316731
+        ],
+        "Fuzzers": [
+          57409584.84357435,
+          58871992.44442325
+        ],
+        "Generic": [
+          10122743.824828748,
+          11585151.42567765
+        ],
+        "Normal": [
+          6150282150.258684,
+          6151744557.859533
+        ],
+        "Reconnaissance": [
+          2847543.988419237,
+          4309951.5892681405
+        ],
+        "Shellcode": [
+          -195422.48299500404,
+          1266985.1178539
+        ],
+        "Worms": [
+          -326335.6781982048,
+          1136071.922650699
+        ]
+      },
+      "noise_meta": {
+        "Analysis": {
+          "mechanism": "gaussian",
+          "noise_scale": 373063.1634818632,
+          "sensitivity": 100000.0,
+          "ci_half_width_95": 731203.8004244519,
+          "snr": 1.6573011235671304,
+          "noise_dominates": false
+        },
+        "Backdoors": {
+          "mechanism": "gaussian",
+          "noise_scale": 373063.1634818632,
+          "sensitivity": 100000.0,
+          "ci_half_width_95": 731203.8004244519,
+          "snr": 2.494652624810128,
+          "noise_dominates": false
+        },
+        "DoS": {
+          "mechanism": "gaussian",
+          "noise_scale": 373063.1634818632,
+          "sensitivity": 100000.0,
+          "ci_half_width_95": 731203.8004244519,
+          "snr": 49.95704970186921,
+          "noise_dominates": false
+        },
+        "Exploits": {
+          "mechanism": "gaussian",
+          "noise_scale": 373063.1634818632,
+          "sensitivity": 100000.0,
+          "ci_half_width_95": 731203.8004244519,
+          "snr": 358.0684776091387,
+          "noise_dominates": false
+        },
+        "Fuzzers": {
+          "mechanism": "gaussian",
+          "noise_scale": 373063.1634818632,
+          "sensitivity": 100000.0,
+          "ci_half_width_95": 731203.8004244519,
+          "snr": 157.07105320477123,
+          "noise_dominates": false
+        },
+        "Generic": {
+          "mechanism": "gaussian",
+          "noise_scale": 373063.1634818632,
+          "sensitivity": 100000.0,
+          "ci_half_width_95": 731203.8004244519,
+          "snr": 30.77341888395296,
+          "noise_dominates": false
+        },
+        "Normal": {
+          "mechanism": "gaussian",
+          "noise_scale": 373063.1634818632,
+          "sensitivity": 100000.0,
+          "ci_half_width_95": 731203.8004244519,
+          "snr": 16489.671442190163,
+          "noise_dominates": false
+        },
+        "Reconnaissance": {
+          "mechanism": "gaussian",
+          "noise_scale": 373063.1634818632,
+          "sensitivity": 100000.0,
+          "ci_half_width_95": 731203.8004244519,
+          "snr": 9.566902737566886,
+          "noise_dominates": false
+        },
+        "Shellcode": {
+          "mechanism": "gaussian",
+          "noise_scale": 373063.1634818632,
+          "sensitivity": 100000.0,
+          "ci_half_width_95": 731203.8004244519,
+          "snr": 1.0982965891777723,
+          "noise_dominates": false
+        },
+        "Worms": {
+          "mechanism": "gaussian",
+          "noise_scale": 373063.1634818632,
+          "sensitivity": 100000.0,
+          "ci_half_width_95": 731203.8004244519,
+          "snr": 0.6442796382165058,
+          "noise_dominates": true
+        }
+      }
+    },
+    "q4_ratio": {
+      "query_name": "attack_ratio",
+      "groups": {
+        "attack_ratio": 0.034230667243216
+      },
+      "true_values": {
+        "attack_ratio": 0.03423224569469629
+      },
+      "suppressed_groups": [],
+      "ci_95": {
+        "attack_ratio": [
+          0.03422067253483917,
+          0.03424066195159284
+        ]
+      },
+      "noise_meta": {
+        "attack_ratio": {
+          "mechanism": "gaussian",
+          "noise_scale": 7.351148937988992,
+          "sensitivity": 1.0,
+          "ci_half_width_95": 9.994708376836347e-06,
+          "snr": 6713.10028082496,
+          "noise_dominates": false
+        }
+      }
+    }
+  },
+  "budget_snapshot": {
+    "dataset_id": "alerts",
+    "total": 4.0,
+    "consumed": 4.0,
+    "reserved": 0.0,
+    "remaining": 0.0,
+    "pct_used": 100.0,
+    "exhausted": true
+  },
+  "error": ""
+}
